@@ -1,4 +1,2 @@
-\# Practicum 3
-
-Demonstration of version control using Git and GitHub.
+This is the second version of the project.
 
